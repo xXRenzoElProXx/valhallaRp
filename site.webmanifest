@@ -1,0 +1,17 @@
+{
+  "name": "Valhalla RP",
+  "short_name": "Valhalla",
+  "description": "Grupo de rol, K-pop y leyendas nórdicas en Telegram.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#051A2D",
+  "theme_color": "#0B2D52",
+  "lang": "es",
+  "categories": ["social", "entertainment"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
